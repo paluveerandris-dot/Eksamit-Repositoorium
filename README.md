@@ -1,2 +1,1 @@
-# Eksamit-Repositoorium
-Eksamitöö tõendusmaterjal: failover.ps1 (kommenteeritud) ja failover.log. Näitab ICMP/varu/import/export loogikat ja testimisel tekkinud ajatempli järjekorra.
+Siia repositooriumisse on koondatud eksamitöö tõendusmaterjalid: PowerShelli failover-skript (failover.ps1) ja rikkeolukorra testimisel tekkiv logifail (failover.log). Skriptis on põhilised konfiguratsioonimuutujad ja loogika kommenteeritud, et oleks arusaadav, kuidas toimub primaarse kättesaadavuse kontroll (ICMP), varuserveri käivitamine, ekspordi põhjal uue varueksemplari loomine ja sündmuste logimine. Logifail näitab ajatempli järgi skripti tegelikku käiku teststsenaariumi käigus (nt exporti intervalli kontroll, standby käivitus, import ja vana varu peatamine).
