@@ -1,0 +1,18 @@
+2026-05-07 02:17:13 - Failover check started.
+2026-05-07 02:17:13 - Auto-export skipped. Next export in 356 minute(s).
+2026-05-07 02:17:13 - Primary VM state: Off
+2026-05-07 02:17:13 - Standby VM state: Off
+2026-05-07 02:17:13 - Primary is not reachable.
+2026-05-07 02:17:13 - Starting standby VM: Zabbix-Standby
+2026-05-07 02:17:13 - Standby is not reachable.
+2026-05-07 02:17:34 - Standby state after start: Running
+2026-05-07 02:17:34 - Attempting to create new standby VM from export.
+2026-05-07 02:17:34 - Importing new standby VM from export: E:\loputoo\export\Zabbix-Primary-20260507-021215\Zabbix-Primary\Snapshots\D4CA39C2-0F19-4B71-9AE5-CB2BA2B67625.vmcx
+2026-05-07 02:17:34 - Using VM path: E:\HyperV\VMs\Zabbix-Standby-New-20260507-021734
+2026-05-07 02:17:34 - Using VHD path: E:\HyperV\VHDs\Zabbix-Standby-New-20260507-021734
+2026-05-07 02:18:14 - New standby VM created successfully: Zabbix-Standby-New
+2026-05-07 02:18:14 - Starting new standby VM: Zabbix-Standby-New
+2026-05-07 02:18:30 - New standby VM state after start: Running
+2026-05-07 02:18:30 - New standby VM heartbeat is reachable: Zabbix-Standby-New
+2026-05-07 02:18:30 - New standby is active. Stopping old standby VM: Zabbix-Standby
+2026-05-07 02:18:34 - Old standby VM stopped: Zabbix-Standby
